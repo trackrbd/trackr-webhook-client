@@ -1,0 +1,6 @@
+homepage: 'https://trackr.bd/'
+documentation: 'https://trackr.bd/docs/point-gtm-to-domain'
+versions:
+  # Replace with the full SHA of the commit that contains template.tpl, then commit this file.
+  - sha: REPLACE_WITH_COMMIT_SHA
+    changeNotes: Initial release.
